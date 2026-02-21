@@ -1,0 +1,26 @@
+{
+  "name": "debv2.2-bot",
+  "version": "2.2.0",
+  "description": "Hybrid bot for Hippins - Combines ZomB, Lilly, and Debbie features with Debbie's Aussie Punk personality",
+  "main": "Debv2.2_Bot.js",
+  "scripts": {
+    "start": "node Debv2.2_Bot.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "stumblechat",
+    "bot",
+    "ai",
+    "chatbot",
+    "puppeteer"
+  ],
+  "author": "DeathAiAus",
+  "license": "ISC",
+  "dependencies": {
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

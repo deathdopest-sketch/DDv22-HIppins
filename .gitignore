@@ -1,0 +1,38 @@
+# Debv2.2 Bot - Git Ignore
+# DeathAIaus - from Death
+
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+
+# Data directories (user data, don't commit)
+Debv2.2_Data/
+*.log
+*.json.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Environment files (if any)
+.env
+.env.local
+
+# Backup files
+*.bak
+*.backup
+*_backup/
